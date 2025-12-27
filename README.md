@@ -1,5 +1,87 @@
-# 💫 About Me:
-i am student<br>i no frontend html css javascript i am also learning backend and database<br>i am also participated in various hackathon<br>i have strong knowledge on both technical and soft skills<br> i know basic korea the advance hindi english punjabi basic of bengali and basic bhojpuri<br>i love travelling sitting in peace and like to cook<br>i am persuing betch degree in computer science <br>i have done 12th from jac board<br>i have done 10th from cbse<br>i have also part of  NSS group
+# 👋 Hi, I'm a Computer Science Engineering Student
+
+🎓 **B.Tech in Computer Science Engineering**  
+💻 Frontend Developer | Backend & Database Learner  
+🌐 Hackathon Participant | NSS Volunteer  
+
+---
+
+## 🧑‍💼 Professional Summary
+
+I am a dedicated and enthusiastic Computer Science Engineering student with a strong foundation in frontend web development using **HTML, CSS, and JavaScript**, and I am currently expanding my expertise in **backend development and database systems**.  
+
+I have actively participated in multiple hackathons, gaining hands-on experience in problem-solving, collaboration, and building real-world solutions under time constraints. Alongside my technical knowledge, I possess strong soft skills, including communication, teamwork, and adaptability.  
+
+I am multilingual, socially responsible through my involvement in the **National Service Scheme (NSS)**, and continuously motivated to learn, grow, and contribute to impactful projects.
+
+---
+
+## 🛠️ Technical Skills
+
+- **Frontend:** HTML, CSS, JavaScript  
+- **Backend:** Currently Learning  
+- **Databases:** Currently Learning  
+- **Tools & Practices:** Git, Team Collaboration, Hackathon Development  
+
+---
+
+## 🤝 Soft Skills
+
+- Strong Communication Skills  
+- Teamwork & Collaboration  
+- Leadership & Responsibility  
+- Problem Solving & Adaptability  
+
+---
+
+## 🌍 Languages Known
+
+- **English** – Fluent  
+- **Hindi** – Advanced  
+- **Punjabi** – Advanced  
+- **Korean** – Basic  
+- **Bengali** – Basic  
+- **Bhojpuri** – Basic  
+
+---
+
+## 🎓 Education
+
+- **Bachelor of Technology (B.Tech)**  
+  Computer Science Engineering *(Pursuing)*  
+
+- **Class XII** – Jharkhand Academic Council (JAC)  
+
+- **Class X** – Central Board of Secondary Education (CBSE)  
+
+---
+
+## 🏅 Activities & Experience
+
+- Active member of **National Service Scheme (NSS)**  
+- Participant in various **Hackathons**  
+- Experience working in team-based and time-bound environments  
+
+---
+
+## 🌱 Interests
+
+- Travelling and exploring new places  
+- Cooking  
+- Spending time in peaceful and mindful environments  
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: *You are here!*  
+- LinkedIn: *(Add your profile link)*  
+- Email: *(Optional)*  
+
+---
+
+⭐ *Always eager to learn, build, and collaborate on meaningful projects.*
+
 
 
 ## 🌐 Socials:
