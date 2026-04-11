@@ -28,7 +28,7 @@ Java | JavaScript | React.js | Node.js | Express.js | MongoDB
 ---
 
 ## 📊 GitHub Stats
-![stats](https://github-readme-stats.vercel.app/api?username=kaurnancy703-ux&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kaurnancy703-ux&show_icons=true&theme=tokyonight)
 
 ---
 
